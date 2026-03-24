@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APES UNITY | Digital Jungle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap');
+        body { font-family: 'Space Grotesk', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(17, 24, 39, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .hero-gradient { background: radial-gradient(circle at center, #065f46 0%, #030712 100%); }
+        .avatar-card:hover { transform: translateY(-10px) scale(1.02); box-shadow: 0 20px 40px rgba(5, 150, 105, 0.2); }
+        .pulse-green:hover { box-shadow: 0 0 20px #10b981; }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 selection:bg-green-500 selection:text-white">
+
+    <nav class="glass fixed w-full z-50 p-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter text-green-400 animate__animated animate__fadeInLeft underline decoration-green-500/30">APES_UNITY</div>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-bold">
+                <a href="#home" class="hover:text-green-400 transition">Home</a>
+                <a href="#gallery" class="hover:text-green-400 transition">Collection</a>
+                <a href="#join" class="px-4 py-2 bg-green-600 rounded-full hover:bg-green-500 transition pulse-green">Join Tribe</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-gradient min-
